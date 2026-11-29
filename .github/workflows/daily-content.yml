@@ -13,7 +13,9 @@ on:
   schedule:
     # Off-peak minutes: GitHub delays jobs that start on the hour. The
     # second run is a backup; each job skips itself if it already ran today.
+    # GitHub sometimes drops scheduled runs, so there are two backups.
     - cron: "17 22 * * *" # 03:47 IST
+    - cron: "37 0 * * *" # 06:07 IST
     - cron: "13 3 * * *" # 08:43 IST
   workflow_dispatch:
     inputs:

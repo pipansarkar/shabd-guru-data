@@ -52,13 +52,32 @@ Future<void> main() async {
     return;
   }
 
-  // 1. Today's editorials.
+  // 1. Today's editorials: published in the last day and not already used
+  // on an earlier day (feeds keep yesterday's pieces for a while).
   final now = DateTime.now().toUtc();
+  String norm(String s) => s.toLowerCase().replaceAll(RegExp(r'[^a-z0-9]'), '');
+  final usedUrls = <String>{};
+  final usedTitles = <String>{};
+  for (final d in days) {
+    for (final w in d['words'] as List) {
+      final src = (w as Map)['source'];
+      if (src is! Map) continue;
+      if (src['url'] is String) {
+        usedUrls.add((src['url'] as String).split('?').first);
+      }
+      if (src['headline'] is String) {
+        usedTitles.add(norm(src['headline'] as String));
+      }
+    }
+  }
   final items = <Item>[];
   for (final f in feeds.entries) {
     final got = await readFeed(f.key, f.value);
     final fresh = got.where(
-      (i) => i.published == null || now.difference(i.published!).inHours < 36,
+      (i) =>
+          (i.published == null || now.difference(i.published!).inHours < 26) &&
+          !usedUrls.contains(i.url.split('?').first) &&
+          !usedTitles.contains(norm(i.title)),
     );
     stdout.writeln('${f.key}: ${got.length} items, ${fresh.length} recent');
     items.addAll(fresh.take(8));
