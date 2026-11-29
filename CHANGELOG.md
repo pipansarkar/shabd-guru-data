@@ -1,5 +1,6 @@
 # Changelog
 
+- v11 (2026-11-29): +24 words: vital, variance, vulnerable, viable, wrath, vanity, wretched, virtuous, vigor, wary, veritable, withhold, vibrant, voluminous, valiant, virulent, veneer, volition, wanton, wield, vehement, wither, willful, veracity (total 211)
 - v8 (2026-11-28): +39 words: prominent, profound, provincial, onset, prestige, paradigm, paradox, prevalent, pertinent, prototype, provisional, periphery, paramount, partisan, pervasive, precursor, plight, provoke, opaque, proxy, precarious, propensity, preclude, predicament, propriety, postulate, oversight, punitive, pivotal, prerogative, pernicious, oblivious, optimize, prowess, ponder, prodigious, poignant, pristine, predilection (total 187)
 - v5 (2026-11-27): +10 words: inherent, indigenous, impulse, intrinsic, inhibit, inclination, intricate, inert, indictment, incense (total 148)
 - v3 (2026-11-26): +10 words: equilibrium, empirical, explicit, encounter, facilitate, feasible, formidable, endure, endurance, elicit (total 138)
