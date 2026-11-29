@@ -123,4 +123,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -F .commit-message
-          git push origin HEAD:main
+          # Another run (or a manual push) may have landed while this one
+          # worked: replay this commit on top and retry, instead of losing
+          # the day's content. A real conflict fails the run as before.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+            git diff --quiet HEAD~1 HEAD -- words.json || dart run validate.dart words.json
+            git diff --quiet HEAD~1 HEAD -- editorial.json || dart run validate.dart editorial.json
+          done
+          exit 1
