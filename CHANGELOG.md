@@ -1,5 +1,6 @@
 # Changelog
 
+- v23 (2026-12-03): +5 words: active, actual, academic, acute, abuse (total 323)
 - v20 (2026-12-02): +35 words: substantial, rhetoric, robust, solemn, sanction, reverence, salient, redundant, skeptical, superfluous, shrewd, strenuous, rudimentary, subversive, relentless, spurious, scanty, stoic, refute, stagnant, respite, sedentary, relinquish, solace, sluggish, steadfast, staunch, surpass, succumb, somber, soothe, solicit, subside, stalemate, servile (total 318)
 - v18 (2026-12-01): +38 words: marginal, modest, manifest, malignant, nominal, negligible, mandatory, naive, melancholy, notorious, novelty, menace, myriad, malice, nocturnal, meager, mutiny, morbid, monotonous, metamorphosis, momentous, malaise, nexus, mediocre, noxious, nascent, mirth, narcissism, malady, negate, murky, moratorium, malleable, nadir, nemesis, nuance, nebulous, nimble (total 283)
 - v14 (2026-11-30): +34 words: foster, enhance, efficacy, endeavor, fidelity, flourish, evoke, expedient, esoteric, endorse, extraneous, evade, emulate, enmity, fraudulent, fervor, equivocal, fortitude, fathom, fluctuate, exuberant, epitome, envisage, forestall, engender, flamboyant, forfeit, flagrant, equanimity, fledgling, fiasco, eulogy, expedite, fickle (total 245)
