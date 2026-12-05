@@ -1,5 +1,6 @@
 # Changelog
 
+- v29 (2026-12-05): +34 words: militant, manifold, nomenclature, maxim, nurture, nostalgia, nomadic, neutralize, mammoth, milestone, microcosm, notoriety, multifaceted, motley, moot, maverick, meddle, nonconformist, myopic, minuscule, magnanimous, mercurial, nullify, morose, magnate, nepotism, meander, nefarious, mettle, minutiae, nettle, neophyte, monolith, noncommittal (total 362)
 - v26 (2026-12-04): +5 words: grave, hierarchy, haven, harsh, homogeneous (total 328)
 - v23 (2026-12-03): +5 words: active, actual, academic, acute, abuse (total 323)
 - v20 (2026-12-02): +35 words: substantial, rhetoric, robust, solemn, sanction, reverence, salient, redundant, skeptical, superfluous, shrewd, strenuous, rudimentary, subversive, relentless, spurious, scanty, stoic, refute, stagnant, respite, sedentary, relinquish, solace, sluggish, steadfast, staunch, surpass, succumb, somber, soothe, solicit, subside, stalemate, servile (total 318)
