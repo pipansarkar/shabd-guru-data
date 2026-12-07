@@ -1,5 +1,6 @@
 # Changelog
 
+- v35 (2026-12-07): +40 words: consensus, coalition, dilemma, contingent, discrepancy, contend, dissent, divergent, demise, conducive, covert, dichotomy, conjecture, disparate, dogmatic, deterrent, concede, cumbersome, destitute, diminution, contentious, dissonance, commensurate, delineate, denounce, discerning, consummate, decorum, dexterity, disseminate, discordant, decipher, confound, craven, devious, clamor, debacle, dissuade, construe, corroborate (total 436)
 - v32 (2026-12-06): +34 words: transition, transient, trigger, transparent, undergo, tribute, upright, traumatic, utmost, turbulent, unilateral, tentative, tangible, unprecedented, tyranny, undermine, turmoil, temperate, tedious, unanimous, utilitarian, thrive, timid, underway, tacit, treachery, upheaval, transgression, tranquil, tenuous, unwittingly, unequivocal, untenable, unruly (total 396)
 - v29 (2026-12-05): +34 words: militant, manifold, nomenclature, maxim, nurture, nostalgia, nomadic, neutralize, mammoth, milestone, microcosm, notoriety, multifaceted, motley, moot, maverick, meddle, nonconformist, myopic, minuscule, magnanimous, mercurial, nullify, morose, magnate, nepotism, meander, nefarious, mettle, minutiae, nettle, neophyte, monolith, noncommittal (total 362)
 - v26 (2026-12-04): +5 words: grave, hierarchy, haven, harsh, homogeneous (total 328)
