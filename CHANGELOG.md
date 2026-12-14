@@ -1,5 +1,6 @@
 # Changelog
 
+- v56 (2026-12-14): +5 words: able, account, access, absolute, accurate (total 633)
 - v53 (2026-12-13): +20 words: subtle, reciprocal, suppress, recourse, sublime, strife, relapse, scorn, stigma, sectarian, retribution, restitution, resolute, resurgence, slander, rectify, repugnant, surmise, sobriety, rife (total 628)
 - v50 (2026-12-12): +30 words: liberal, liability, legitimate, keen, legacy, latent, kinetic, levy, litigation, kernel, liaison, lofty, luminous, lure, loom, logistical, lenient, knack, luxuriant, laudable, lurid, languid, leeway, loathsome, lustrous, listless, liquidate, kindle, lopsided, loathe (total 608)
 - v47 (2026-12-11): +39 words: embryonic, extant, entail, endemic, egalitarian, embody, fraught, edict, embark, eclectic, fanciful, elucidate, encroachment, febrile, fruition, fortuitous, fanatic, emanate, fastidious, finesse, furtive, falter, espouse, erudite, fallible, eschew, foray, fitful, egregious, egress, fetter, exhort, feign, extol, flippant, effusive, emancipate, facetious, efface (total 578)
