@@ -1,5 +1,6 @@
 # Changelog
 
+- v61 (2026-12-16): +34 words: livelihood, lynch, landmark, lapse, longevity, ledger, lexicon, lavish, labyrinth, libel, laxity, laud, livid, larceny, lurch, levity, luscious, labyrinthine, lurk, knave, laconic, lithe, licentious, lassitude, knell, lacuna, largesse, knotty, libertine, limpid, laudatory, languor, lugubrious, loquacious (total 707)
 - v58 (2026-12-15): +40 words: effect, economy, effort, element, emphasis, elsewhere, emperor, enormous, enable, emotion, engage, engineer, emerge, employ, encouraging, embrace, enforce, engaging, earnest, encyclopedia, energetic, enclosure, educate, empathy, ensemble, endowment, enlarge, encompass, eclipse, emblem, enrich, enact, elevate, edifice, inject, endanger, enroll, empower, enquire, elongate (total 673)
 - v56 (2026-12-14): +5 words: able, account, access, absolute, accurate (total 633)
 - v53 (2026-12-13): +20 words: subtle, reciprocal, suppress, recourse, sublime, strife, relapse, scorn, stigma, sectarian, retribution, restitution, resolute, resurgence, slander, rectify, repugnant, surmise, sobriety, rife (total 628)
