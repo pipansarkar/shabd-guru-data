@@ -1,5 +1,6 @@
 # Changelog
 
+- v85 (2026-12-23): +39 words: optimal, orthodox, offset, overt, predominant, patronage, oppressive, ordeal, primordial, perilous, permeable, ornate, precept, polemic, precocious, oration, plethora, preposterous, pinnacle, palatable, prodigal, pretentious, onerous, penchant, precipitous, panacea, perusal, ostensible, perfunctory, pensive, pejorative, placate, ostentatious, preemptive, oscillate, premonition, pitfall, parsimonious, pandemonium (total 931)
 - v82 (2026-12-22): +24 words: intangible, inaugural, incipient, junta, insatiable, insular, interminable, infinitesimal, implacable, incredulous, insurgent, ineffable, indomitable, intimation, intrepid, jovial, inviolable, impertinent, insuperable, jubilant, inveterate, invective, inculcate, incendiary (total 892)
 - v79 (2026-12-21): +20 words: catalyst, drastic, cynical, dormant, congenial, caustic, conciliatory, dispel, divisive, dissident, cursory, docile, dissipate, derogatory, convoluted, clout, candor, deflect, dogged, clemency (total 868)
 - v76 (2026-12-20): +30 words: testament, threshold, undertake, tenure, tout, transcend, traverse, tangential, uncanny, unwarranted, taper, thrift, tantamount, tumult, underscore, thwart, unravel, upsurge, unrelenting, taint, tutelage, unwieldy, unfettered, unyielding, unabated, unobtrusive, tribulation, terse, unbridled, trepidation (total 848)
