@@ -1,5 +1,6 @@
 # Changelog
 
+- v89 (2026-12-24): +35 words: bias, analogous, accord, affinity, advent, bizarre, archaic, ardent, assent, aversion, bland, attrition, avert, accrue, blight, burgeoning, avid, agile, badger, banish, bastion, accentuate, accomplice, adage, banter, acme, arcane, agitate, assuage, abeyance, attenuate, acrimonious, absolve, belittle, adroit (total 966)
 - v85 (2026-12-23): +39 words: optimal, orthodox, offset, overt, predominant, patronage, oppressive, ordeal, primordial, perilous, permeable, ornate, precept, polemic, precocious, oration, plethora, preposterous, pinnacle, palatable, prodigal, pretentious, onerous, penchant, precipitous, panacea, perusal, ostensible, perfunctory, pensive, pejorative, placate, ostentatious, preemptive, oscillate, premonition, pitfall, parsimonious, pandemonium (total 931)
 - v82 (2026-12-22): +24 words: intangible, inaugural, incipient, junta, insatiable, insular, interminable, infinitesimal, implacable, incredulous, insurgent, ineffable, indomitable, intimation, intrepid, jovial, inviolable, impertinent, insuperable, jubilant, inveterate, invective, inculcate, incendiary (total 892)
 - v79 (2026-12-21): +20 words: catalyst, drastic, cynical, dormant, congenial, caustic, conciliatory, dispel, divisive, dissident, cursory, docile, dissipate, derogatory, convoluted, clout, candor, deflect, dogged, clemency (total 868)
