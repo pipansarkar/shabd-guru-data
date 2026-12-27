@@ -1,5 +1,6 @@
 # Changelog
 
+- v100 (2026-12-27): +5 words: breach, barren, amorphous, allocate, amend (total 1019)
 - v97 (2026-12-26): +10 words: sovereign, reinforce, strive, stark, requisite, retrieve, sparse, slack, refractory, sinister (total 1014)
 - v93 (2026-12-25): +38 words: integrity, intact, induce, indispensable, integrate, incompatible, infer, ingenious, invoke, injunction, impartial, illicit, infamous, impair, immutable, infiltrate, indemnity, impervious, indulgent, irrevocable, inquisitive, invalidate, indelible, inkling, impregnable, insolvent, inequity, impudent, infringe, imprudent, incursion, irrefutable, intransigent, jaded, incontrovertible, ingenuous, innuendo, inauspicious (total 1004)
 - v89 (2026-12-24): +35 words: bias, analogous, accord, affinity, advent, bizarre, archaic, ardent, assent, aversion, bland, attrition, avert, accrue, blight, burgeoning, avid, agile, badger, banish, bastion, accentuate, accomplice, adage, banter, acme, arcane, agitate, assuage, abeyance, attenuate, acrimonious, absolve, belittle, adroit (total 966)
