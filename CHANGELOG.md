@@ -1,5 +1,6 @@
 # Changelog
 
+- v103 (2026-12-28): +25 words: heritage, grasp, genesis, herald, hypothetical, heterogeneous, grim, gracious, gigantic, hegemony, hardship, gloom, humane, heed, harness, holistic, heresy, grotesque, hinder, homage, guise, gallant, hypocrisy, grievance, hindrance (total 1044)
 - v100 (2026-12-27): +5 words: breach, barren, amorphous, allocate, amend (total 1019)
 - v97 (2026-12-26): +10 words: sovereign, reinforce, strive, stark, requisite, retrieve, sparse, slack, refractory, sinister (total 1014)
 - v93 (2026-12-25): +38 words: integrity, intact, induce, indispensable, integrate, incompatible, infer, ingenious, invoke, injunction, impartial, illicit, infamous, impair, immutable, infiltrate, indemnity, impervious, indulgent, irrevocable, inquisitive, invalidate, indelible, inkling, impregnable, insolvent, inequity, impudent, infringe, imprudent, incursion, irrefutable, intransigent, jaded, incontrovertible, ingenuous, innuendo, inauspicious (total 1004)
