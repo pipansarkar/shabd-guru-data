@@ -1,5 +1,6 @@
 # Changelog
 
+- v109 (2026-12-30): +39 words: ultimate, temporal, triumph, treatise, trait, terminate, truce, upbringing, tactile, unison, unscrupulous, tenet, tortuous, untoward, underpinnings, truism, unseemly, unremitting, trite, unfathomable, uncouth, tractable, unguarded, unkempt, unassuming, usurp, trample, tirade, urbane, unassailable, unmitigated, tempestuous, tether, trenchant, torpor, ungainly, temerity, tycoon, understate (total 1107)
 - v106 (2026-12-29): +24 words: moderate, modify, normative, miniature, merge, mock, mentor, maneuver, niche, muster, makeshift, menial, muddle, magnify, notional, modicum, moribund, misnomer, multifarious, melee, mayhem, morass, memento, mutable (total 1068)
 - v103 (2026-12-28): +25 words: heritage, grasp, genesis, herald, hypothetical, heterogeneous, grim, gracious, gigantic, hegemony, hardship, gloom, humane, heed, harness, holistic, heresy, grotesque, hinder, homage, guise, gallant, hypocrisy, grievance, hindrance (total 1044)
 - v100 (2026-12-27): +5 words: breach, barren, amorphous, allocate, amend (total 1019)
