@@ -1,5 +1,6 @@
 # Changelog
 
+- v117 (2027-01-01): +16 words: native, monetary, notable, momentum, negotiate, mediate, notify, neurosis, necessitate, nirvana, masquerade, mnemonic, mire, mishap, meteoric, mendicant (total 1162)
 - v113 (2026-12-31): +39 words: fiscal, fertile, faction, erroneous, epoch, equitable, facade, eccentric, fictitious, envoy, ferocious, ferment, fiat, filial, feud, forlorn, flair, forte, forsake, erstwhile, enumerate, fetish, forthright, epiphany, elude, escalate, emaciated, fawn, echelon, fortify, entreat, felicitous, enjoin, ennui, fetid, flaunt, fatuous, ebullient, feint (total 1146)
 - v109 (2026-12-30): +39 words: ultimate, temporal, triumph, treatise, trait, terminate, truce, upbringing, tactile, unison, unscrupulous, tenet, tortuous, untoward, underpinnings, truism, unseemly, unremitting, trite, unfathomable, uncouth, tractable, unguarded, unkempt, unassuming, usurp, trample, tirade, urbane, unassailable, unmitigated, tempestuous, tether, trenchant, torpor, ungainly, temerity, tycoon, understate (total 1107)
 - v106 (2026-12-29): +24 words: moderate, modify, normative, miniature, merge, mock, mentor, maneuver, niche, muster, makeshift, menial, muddle, magnify, notional, modicum, moribund, misnomer, multifarious, melee, mayhem, morass, memento, mutable (total 1068)
